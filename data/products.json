@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-23T19:55:36.743657",
-  "total_products": 262,
+  "last_updated": "2026-11-30T20:54:21.326010",
+  "total_products": 267,
   "products": [
     {
       "id": "rm-home-2526",
@@ -5589,6 +5589,111 @@
       "brand": "Nike",
       "special": false,
       "added_date": "2026-11-23",
+      "auto_generated": true
+    },
+    {
+      "id": "fiji-home-2026-27",
+      "cat": "fut",
+      "t": "Fiji 26-27 Home Kit",
+      "sub": "Official Fiji national team home kit for 2026-27 season",
+      "tags": [
+        "fiji",
+        "national team",
+        "home kit",
+        "2026-27"
+      ],
+      "date": "2026",
+      "prices": [],
+      "links": [],
+      "brand": "Unknown",
+      "special": false,
+      "added_date": "2026-11-30",
+      "auto_generated": true
+    },
+    {
+      "id": "psg-jordan-collab",
+      "cat": "fut",
+      "t": "Paris Saint-Germain x Jordan Jerseys",
+      "sub": "Collection of PSG x Jordan collaboration jerseys - best and worst designs reviewed",
+      "tags": [
+        "psg",
+        "jordan",
+        "collaboration",
+        "jersey"
+      ],
+      "date": "2026",
+      "prices": [],
+      "links": [],
+      "brand": "Jordan",
+      "special": true,
+      "added_date": "2026-11-30",
+      "auto_generated": true
+    },
+    {
+      "id": "pistons-new-jerseys-2026",
+      "cat": "bsk",
+      "t": "Detroit Pistons New Jerseys",
+      "sub": "Limited wear jerseys debuting vs Orlando Magic, worn three times",
+      "tags": [
+        "pistons",
+        "new-jersey",
+        "limited-edition",
+        "2026-27"
+      ],
+      "date": "Dec 2026",
+      "prices": [],
+      "links": [
+        {
+          "t": "Detroit Pistons Official",
+          "u": "https://www.nba.com/pistons"
+        }
+      ],
+      "brand": "Nike",
+      "special": true,
+      "added_date": "2026-11-30",
+      "auto_generated": true
+    },
+    {
+      "id": "nba-specter-edition-uniforms-2026",
+      "cat": "bsk",
+      "t": "NBA Specter Edition Uniforms",
+      "sub": "Nike new uniform design for oldest NBA franchises, 76ers debut Dec",
+      "tags": [
+        "specter-edition",
+        "new-uniforms",
+        "76ers",
+        "oldest-franchises"
+      ],
+      "date": "Dec 2026",
+      "prices": [],
+      "links": [
+        {
+          "t": "NBA Specter Edition Details",
+          "u": "https://www.nba.com"
+        }
+      ],
+      "brand": "Nike",
+      "special": true,
+      "added_date": "2026-11-30",
+      "auto_generated": true
+    },
+    {
+      "id": "y3-jeff-hamilton-kimi-antonelli-2026",
+      "cat": "formula1",
+      "t": "Kimi Antonelli F1 Title Bespoke Jacket",
+      "sub": "Y-3 and Jeff Hamilton collaborate on limited edition jacket celebrating Antonelli's first F1 title",
+      "tags": [
+        "bespoke",
+        "limited edition",
+        "collaboration",
+        "F1 champion"
+      ],
+      "date": "Nov 2026",
+      "prices": [],
+      "links": [],
+      "brand": "Y-3 / Jeff Hamilton",
+      "special": true,
+      "added_date": "2026-11-30",
       "auto_generated": true
     }
   ]
