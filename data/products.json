@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T20:54:21.326010",
-  "total_products": 267,
+  "last_updated": "2026-12-07T21:29:32.617131",
+  "total_products": 271,
   "products": [
     {
       "id": "rm-home-2526",
@@ -5694,6 +5694,82 @@
       "brand": "Y-3 / Jeff Hamilton",
       "special": true,
       "added_date": "2026-11-30",
+      "auto_generated": true
+    },
+    {
+      "id": "bears-1936-throwback-nfl-2026",
+      "cat": "nfl",
+      "t": "Bears 1936 Throwback Uniform",
+      "sub": "NFL Week 13 throwback uniform inspired by 1936 era",
+      "tags": [
+        "throwback",
+        "bears",
+        "week13",
+        "vintage"
+      ],
+      "date": "Dec 2026",
+      "prices": [],
+      "links": [],
+      "brand": "NFL",
+      "special": true,
+      "added_date": "2026-12-07",
+      "auto_generated": true
+    },
+    {
+      "id": "steelers-1933-throwback-nfl-2026",
+      "cat": "nfl",
+      "t": "Steelers 1933 Throwback Uniform",
+      "sub": "NFL throwback uniform featuring bold gold accents from 1933",
+      "tags": [
+        "throwback",
+        "steelers",
+        "vintage",
+        "gold"
+      ],
+      "date": "Dec 2026",
+      "prices": [],
+      "links": [],
+      "brand": "NFL",
+      "special": true,
+      "added_date": "2026-12-07",
+      "auto_generated": true
+    },
+    {
+      "id": "seahawks-1990s-throwback-mnf-2026",
+      "cat": "nfl",
+      "t": "Seahawks 1990s Throwback Uniform",
+      "sub": "Seattle Seahawks wearing 1990s-era throwback uniforms on MNF",
+      "tags": [
+        "throwback",
+        "seahawks",
+        "1990s",
+        "mnf"
+      ],
+      "date": "Dec 2026",
+      "prices": [],
+      "links": [],
+      "brand": "NFL",
+      "special": true,
+      "added_date": "2026-12-07",
+      "auto_generated": true
+    },
+    {
+      "id": "buccaneers-chargers-nostalgia-2026",
+      "cat": "nfl",
+      "t": "Buccaneers & Chargers Nostalgia Uniforms",
+      "sub": "Throwback uniform game between Buccaneers and Chargers",
+      "tags": [
+        "throwback",
+        "nostalgia",
+        "buccaneers",
+        "chargers"
+      ],
+      "date": "Dec 2026",
+      "prices": [],
+      "links": [],
+      "brand": "NFL",
+      "special": true,
+      "added_date": "2026-12-07",
       "auto_generated": true
     }
   ]
